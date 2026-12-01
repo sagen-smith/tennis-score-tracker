@@ -1,0 +1,26 @@
+
+## File Dependency Chart
+
+```text
+                 tennis
+                   |
+        +----------+-----------+
+        |          |           |
+      main.o   TennisMatch.o  TennisGame.o
+        |          |           |
+     main.cpp  TennisMatch.cpp TennisGame.cpp
+        |          |           |
+        +----> TennisMatch.h   |
+                   |           |
+                   +----> TennisGame.h
+                               ^
+                               |
+                         TennisGame.cpp
+```
+
+## Program Structure
+
+- **main.cpp** — Handles user input and runs the program.
+- **TennisMatch.cpp/.h** — Tracks games, sets, and match winners.
+- **TennisGame.cpp/.h** — Tracks individual points and game winners.
+- **Makefile** — Compiles and links the files into the `tennis` executable.
